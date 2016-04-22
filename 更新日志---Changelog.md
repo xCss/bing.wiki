@@ -1,3 +1,6 @@
+## 2016-4-22
+ - [x] 新增`高斯模糊`图片接口
+
 ## 2016-04-09  
  - [x] 每日自动抓取壁纸  
  - [x] 自动上传壁纸到[七牛云存储](https://portal.qiniu.com/signup?code=3lqtwli7mylaq)  
